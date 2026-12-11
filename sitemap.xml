@@ -1,21 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://lhsmtech.com/</loc>
-  </url>
-  <url>
-    <loc>https://lhsmtech.com/pcs</loc>
-  </url>
-  <url>
-    <loc>https://lhsmtech.com/services</loc>
-  </url>
-  <url>
-    <loc>https://lhsmtech.com/about</loc>
-  </url>
-  <url>
-    <loc>https://lhsmtech.com/careers</loc>
-  </url>
-  <url>
-    <loc>https://lhsmtech.com/contact</loc>
-  </url>
+  <url><loc>https://lhsmtech.com/</loc></url>
+  <url><loc>https://lhsmtech.com/pcs</loc></url>
+  <url><loc>https://lhsmtech.com/services</loc></url>
+  <url><loc>https://lhsmtech.com/about</loc></url>
+  <url><loc>https://lhsmtech.com/careers</loc></url>
+  <url><loc>https://lhsmtech.com/contact</loc></url>
+  <url><loc>https://lhsmtech.com/privacy</loc></url>
+  <url><loc>https://lhsmtech.com/terms</loc></url>
+  <url><loc>https://lhsmtech.com/cookies</loc></url>
 </urlset>
