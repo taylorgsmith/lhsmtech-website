@@ -56,7 +56,8 @@ img{display:block;width:100%;object-fit:cover}
 .mt-lg{margin-top:70px}
 
 /* Buttons and links */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;background:var(--text);color:#151715;border:1px solid var(--text);font:700 14px/1.2 var(--sans);letter-spacing:.03em;cursor:pointer;transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 22px;background:var(--text);color:#151715;border:1px solid var(--text);font:700 14px/1.2 var(--sans);letter-spacing:.03em;cursor:pointer;transition:background .2s,color .2s,scale .15s}
+.btn:active{scale:.97}
 .btn:hover{background:transparent;color:var(--text)}
 .btn.ghost{background:transparent;color:var(--text);border-color:rgba(255,255,255,.3)}
 .btn.ghost:hover{background:var(--text);color:var(--bg)}
